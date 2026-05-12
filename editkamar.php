@@ -3,6 +3,9 @@ require_once "koneksi.php";
 
 
 
+
+
+
 $sql = "SELECT tipe_kamar FROM kamar ORDER BY tipe_kamar";
 $result = mysqli_query($conn, $sql);
 if (mysqli_num_rows($result)<0){

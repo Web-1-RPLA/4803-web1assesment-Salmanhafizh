@@ -7,6 +7,8 @@ $no_ktp = mysqli_real_escape_string($conn, trim($_POST['no_ktp']));
 $no_hp = mysqli_real_escape_string($conn, trim($_POST['no_hp']));
 $alamat = mysqli_real_escape_string($conn, trim($_POST['alamat']));
 
+
+
 function ifEmpty($data, $input){
     if(empty($input)){
     echo $data . " is required!";

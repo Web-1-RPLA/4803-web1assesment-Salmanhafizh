@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hotel D3 RPLA Telkom University</title>
     <script>
+
+        
         function confirmationDelete(id){
             if(confirm("Yakin ingin menghapus?")){
                 window.location.href = "hapustamu.php?id=" + id;

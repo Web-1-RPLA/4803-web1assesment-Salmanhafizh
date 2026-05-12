@@ -6,6 +6,8 @@
         <title>Hotel D3 RPLA Telkom University</title>
 </head>
 <body>
+
+
     <h1>Tambah Tamu Baru</h1>
     <form action="prosesTamu.php" method="post">
         <label for="nama">Nama Lengkap</label><br>

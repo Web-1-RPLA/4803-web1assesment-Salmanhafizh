@@ -3,6 +3,10 @@ require_once "koneksi.php";
 $id = mysqli_real_escape_string($conn, trim($_GET['id']));
 
 if(empty($id)){
+
+
+
+
     echo "ID TIDAK TERBACA!";
 }
 

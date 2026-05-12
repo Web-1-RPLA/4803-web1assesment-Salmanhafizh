@@ -5,6 +5,7 @@ $username = "root"; // Ganti dengan username database Anda
 $password = ""; // Ganti dengan password database Anda
 $database = "perpustakaan"; // Ganti dengan nama database Anda
 
+
 // Membuat koneksi ke database
 $conn = mysqli_connect($servername, $username, $password, $database);
 

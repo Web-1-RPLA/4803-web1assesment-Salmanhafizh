@@ -10,6 +10,7 @@
                 window.location.href = "hapustamu.php?id=" + id;
             }
         }
+        
     </script>
 </head>
 <body>
